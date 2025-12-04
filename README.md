@@ -16,6 +16,7 @@ HTML, CSS, JavaScript, Node.js, NPM, Next.js, Electron ve Python kullanarak uygu
   <img src="https://img.shields.io/badge/Electron-2c2e3b?style=for-the-badge&logo=electron&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" />
 </p>
+Öğreniliyor.
 
 ---
 
